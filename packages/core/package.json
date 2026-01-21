@@ -1,0 +1,30 @@
+{
+  "name": "@lector/core",
+  "version": "0.1.0",
+  "description": "Core orchestration logic for multi-agent AI system",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": "^18.0.0 || ^20.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest"
+  },
+  "dependencies": {
+    "reflect-metadata": "^0.1.13",
+    "@nestjs/common": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0"
+  },
+  "peerDependencies": {
+    "langchain": ">=0.1.0"
+  }
+}

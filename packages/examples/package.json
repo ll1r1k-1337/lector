@@ -1,0 +1,20 @@
+{
+  "name": "@lector/examples",
+  "version": "0.1.0",
+  "description": "Examples and usage demonstrations for the multi-agent AI system",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node-dev src/index.ts"
+  },
+  "dependencies": {
+    "@lector/core": "^0.1.0",
+    "@lector/persistence": "^0.1.0",
+    "langchain": "^0.1.0",
+    "@nestjs/platform-express": "^10.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}
