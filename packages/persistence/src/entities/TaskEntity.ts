@@ -20,7 +20,7 @@ export class TaskEntity extends BaseEntity {
   payload!: Record<string, any>;
 
   @Column({ default: 'pending' })
-  status!: 'pending' | 'in_progress' | 'completed' | 'failed';
+  status: 'pending' | 'in_progress' | 'completed' | 'failed' = 'pending';
 
   @Column('simple-json')
   result: Record<string, any> = {};
