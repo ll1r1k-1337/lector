@@ -4,7 +4,8 @@
   "description": "Examples and usage demonstrations for the multi-agent AI system",
   "scripts": {
     "start": "ts-node src/index.ts",
-    "dev": "ts-node-dev src/index.ts"
+    "dev": "ts-node-dev src/index.ts",
+    "build": "node ../../node_modules/typescript/bin/tsc -p tsconfig.json"
   },
   "dependencies": {
     "@lector/core": "^0.1.0",
